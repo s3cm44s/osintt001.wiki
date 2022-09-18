@@ -22,15 +22,13 @@ Fomos nos instagram do projeto <b>Alimentando Necessidades</b> e até a seguinte
 
  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7Sfym_RIFNaGW_92G-MPQydQ4ABGIPpDGoHB7HZM9e-ZdM6XFCcbbXu7vPOLAM8sCl54aoJlL2Z7qxgeiS_P8cHBYToczaZ7y_9M92JetfwW8T6nvSO7acMvNuIvIV5-VBkAy4hbo_73sVGQdnDylvG4uXnmw_bCbPQITibCr49IhF7CNZ6OOBIFVaw/s1600/94ba93db-87d5-4a21-af14-8a709bf4c9d6.jpeg" width="250" height="600" />
 </div>  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXV75uTMVdMiqkrEvJCcj0TMdvoKCg6sEg9sRrrPm1LSRMGJKCWy1CB5FcPjkbp7FekQLZU4JWxKXidKNcDDTEFiu8_aLs1fYsP7eCdWlexKALhb8-HiLK9sZoRB00ZKt4kTAQVPnV19axdFGSQEkpx8_dkCNIi0-Fate6wrH-dpWG8_7YsMXll2Nntw/s1600/9a400772-3e5c-4271-a8c3-e744c99a9449.jpeg" width="250" height="600" />
-</div> <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEies06eM1pkcToBJNpTOpICiGHXt7ozI9G3Rpq_AiE5HC9c2ADUKMurkK15ZgxhzvUcMChyZZAdSbaNxOqOkLDzl2RGrYwpwcaOohUDcL3Ey_wEjSEh7Y8CB3b8AsFWAIwlKB1MDdgNx1MI7DSLCUOVRdUZARv-3qeKCBKsXu5QDorq81uYc2k_ZDgnGw/s1600/8afd02fc-1f53-4e00-b59f-82477c81b7d6.jpeg" width="250" height="600" />
-</div>
+</div> 
 
 Também não existe nenhuma foto, menção ou seguida a nenhuma Taynara Motta no instagram da sua melhor amiga, Duda Poleza
 
  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrCR1ftPKQEWfMuZiE9G_WnzAwJnhRh_Ly2PSoCDRWZXJNgwgzarMvbPYEt2EYw4mCbrxJix1rzReRNwRP8lrtoxQ5sM68BKUFAaV5RuIstrKvVM2k3TGoSftx-_Rv8hC1cmdv2qJbFCMe3yaA-P0gP6Shk0Xu1cD5RzzVjkCnQKVtdX5Rro2Q4WigqQ/s1600/2594507f-7684-4c77-baab-0b57d55015d4.jpeg" width="250" height="600" />
 </div>  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWk1ith50smNkT51q58lmsemCq6aD9CqM6h0R_I2FfKpHP29UugArEDKBj_5THgLMFT_01NnYFKqvURNwuE7mKHtfTi1cin4uVlgresyS6iI34BPMKLr_DMcuHpkOdntjTU4__2jxejNJz23a-DjnQVefhLR8e_y0tNTDuk1OSov9HAIr_MJi4VFByHA/s1600/e274bc62-7c12-4225-87da-6dd9baa5e229.jpeg" width="250" height="600" />
-</div> <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw6BAwhFf78qEYIcdILZ-n6TrmRlQtUoHSFgyCj86a1n5QP0-6TWQdElNErZAFNETcC9enuVa6Q5BQA75IJiEaVKzzPwfMc3WtOeYzwvurDweRf5oeMHYcgLpuhgwUEXNtE52t1OjAxCPIp-dAFd-Y-9boIZaGykUigOWfV4HgCJUtBBHagyhBGYQc_Q/s1600/8f3e1d23-30d9-4be3-a19d-6919d8e8eb5b.jpeg" width="250" height="600" />
-</div>
+</div> 
 
 Mas vamos dar o beneficio da duvida, muita coisa pode ter acontecido. A Taynara pode ter deletado o instagram, pode nunca ter feito um, enfim, inúmeras possibilidades, vamos pesquisar mais.
 
