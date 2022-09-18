@@ -77,6 +77,12 @@ A foto da entrega da marmita foi tirada na frente do restaurante do padrasto da 
 
 Também encontram-se divergências nos dados dos tweets do projeto Alimentando Necessidades, onde, em um mês ė informado que foi encontrado X quantidade de quentinhas no meses anteriores, enquanto nos meses anteriores, encontram-se tweets com outros valores. Como isso foi recorrente e encontramos uma grande quantidade, não vamos colocar os prints das imagens, vocês podem achar com uma stalkeada mínima no twitter  [https://twitter.com/alimentando_n](https://twitter.com/alimentando_n)
 
+Por fim, outra inconsistência foi em um relato de que teriam sido hackeados ha algum tempo. Acontece que, pra "hackear" em si, teriam que cadastrar o email divulgado em outra conta.  Exemplo, se alguém tentar mandar um pix para @sec, o banco em questão ira perguntar onde esta o @sec, e o direct interno vai no direct do bacen, como ele foi descadastrado, vai retornar e nao vai existir completo. Então, para efetivar uma fralde, teriam que cadastrar @sec em outra conta. 
+
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVnlNMZo5gklotBXOTWx7Fuq4UUsSvKPJjhKO-L_8xp7ihP2sqU9aXLG9sMu6zoXMG3hEi-4zjbr573RkYuBm2jwyS5lEuzv0G4Jz7AZq6bEQgfwRHD0Koh4LOj4cdFgN2WLjgVZLSPpRgcU8P-1sO2ZwTqdmQei6ImDGaH1cxE5Y7bSDk6cMwPJ5U6w/s1180/Captura%20de%20Tela%202022-09-18%20a%CC%80s%2016.07.39.png" width="400" height="470" />
+</div>  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitWGAOUwIUjDT-BH33iYg7NPPg9iv8VPTqg32CY9XtjVkWUtSnWNiGRFv8BjoFQx1sDwqyciYVWYMOuo-nYt0v6We5-rRVvtRpO6BxzVb6atl4eh75kkbb7Gc1BrdxNx3CGzCjGqbDLK5mWQXN4t8f_SB6qOutrflZA5LqB6ucGPeX8j4ZGtv9JytMiQ/s1180/Captura%20de%20Tela%202022-09-18%20a%CC%80s%2016.07.50.png" width="400" height="470" />
+</div>  
+
 O estudo do caso ainda está em desenvolvimento e desde então não temos a intenção de afirmar alguma coisa mas sim de estimular o pensamento crítico e a pesquisa para esclarecimentos. 
 
 
