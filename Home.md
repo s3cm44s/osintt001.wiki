@@ -51,7 +51,19 @@ No nosso painel de controle, o IP dela bateu perto, de Gaspar, um município a 3
 
 Mesmo assim, ela dizia que o Tainara dela era com I e não Y e ela não fazia ideia desse projeto. Porém, fomos atrás de mais informações para confirmar se ela era ou não a Taynara_Motta10 que estávamos procurando para validar a sua existência. Achamos todas as redes sociais da mesma e em nenhuma há ligação ou conexão com Duda Polaza (então melhor amiga da Taynara_Motta10) ou projeto alimentando necessidades. Achamos inclusive o Tainara Mota d* R* L onde a escrita não bate com a da Taynara_Motta10. (Não vamos divulgar com imagens para preservar a mesma)
 
-Logo, chegamos a seguinte conclusão: Não existe nenhuma Taynara Motta, atualmente, em banco de dados do estado de Santa Catarina, muito menos na cidade de Blumenau, especificamente, assim como até então não existe Taynara Motta em nenhuma rede social, além do twitter, onde todos os tweets desde a sua criação são para divulgar os projetos do Alimentando Necessidades e Absorvendo Necessidades (um projeto anterior que ela tinha com sua amiga, Eduarda Polaza, para arrecadar dinheiro para absorventes e mulheres em situação de pobreza menstrual). 
+Assim como, a foto da Taynara_Motta10 na verdade, é de uma menina chamada Larissa, upada em um perfil do Pintrest
+
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5x4G6dypypEQ4CVgsS--xszPXiY2hb6nDaiFPv5EePoglnf_BxSd3cxWd2WhMIkh1x21BeC71rtreL3STD_5JnSD320mRYTtOkMhnnil_GBSRdNl4Ook22_G4CpETQGzZRMY50lxA7kX7q1384MQYh_lOHb67m7uPqjv2WsRrHg810yUh1fRe_d54sA/s1600/975fbefa-a0d3-49f1-8095-d967d4e38520.jpeg" width="400" height="600" />
+</div>  
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4W0eEDNBgPM3PcHKEQI7aLT4HHh1YVugnMB2ZyRF4shWLSk873Ak8tMx53uDNTUmnhGTBk25uAAeXbZLsF46kcSYTUrOAyJDVMZZ5bUYvZ5jvxmWKSZ-wlyMDGbLTWwAVldXsfwgYfDDLec1n8ILQSpMDsMXjT-1KGGFpu88B59e_fJyaWhX4s3fWOQ/s827/8a9309cd-1904-4262-b2b5-2068ec0837b7.jpeg" width="400" height="450" />
+</div>  
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDW2bMzj5S1hGCDcvoZl0yjBdNlB-r-eugtTNYfGnVTKBibHypEMng7dpYAXr78w8LWCyqSB-UECTGwr_4a9Fz7o586JDddPO49tFCH5v1HdJQYsYAQyvZukoJIhBEfFQHE7f5jfnYrIBWGValWLFAJgt9mVaJM0DWTyF1fAJvbRfY62LzCOkYaATpIg/s752/9da685bb-9a59-4b6e-9f65-0fe50270e50b.jpeg" width="400" height="450" />
+</div>  
+
+
+
+
+Logo, chegamos a seguinte conclusão: Não existe nenhuma Taynara Motta, atualmente, a foto da mesma é fake alem dela nao ser localizada em banco de dados do estado de Santa Catarina, muito menos na cidade de Blumenau, especificamente, assim como até então não existe Taynara Motta em nenhuma rede social, além do twitter, onde todos os tweets desde a sua criação são para divulgar os projetos do Alimentando Necessidades e Absorvendo Necessidades (um projeto anterior que ela tinha com sua amiga, Eduarda Polaza, para arrecadar dinheiro para absorventes e mulheres em situação de pobreza menstrual). 
     <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKLwLy7Oqe4YCq8xmRVKoKtZw72vc1HChSxbDxkIiaEyeN1n5uYDL-vD0uU8f6iQ9BIgGXsKZ-Q2POOkrLiMLWr5_v_RUYf40m7xmd8oxVBpjsQjt9LVMd9R8GjZyJI4_bgW4_ij_bH8DO9CCl2UM-7GhJgebTkipXSRmeNosVynYsstwPz0HFxK6yqA/s828/ac6902c8-f55c-442a-a983-261ac5cd9409.jpeg" width="400" height="350" />
 </div>
 
@@ -83,6 +95,7 @@ Por fim, outra inconsistência foi em um relato de que teriam sido hackeados ha 
 </div>  
 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVnlNMZo5gklotBXOTWx7Fuq4UUsSvKPJjhKO-L_8xp7ihP2sqU9aXLG9sMu6zoXMG3hEi-4zjbr573RkYuBm2jwyS5lEuzv0G4Jz7AZq6bEQgfwRHD0Koh4LOj4cdFgN2WLjgVZLSPpRgcU8P-1sO2ZwTqdmQei6ImDGaH1cxE5Y7bSDk6cMwPJ5U6w/s1180/Captura%20de%20Tela%202022-09-18%20a%CC%80s%2016.07.39.png" width="400" height="470" />
 </div>  
+
 
 
 
