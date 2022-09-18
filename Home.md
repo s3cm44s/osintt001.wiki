@@ -56,7 +56,7 @@ Logo, chegamos a seguinte conclusão: Não existe nenhuma Taynara Motta, atualme
 </div>
 
 
-Sobre o projeto antigo, Absorvendo Necessidades, o pix ia para Graziela Poleza, mãe de Duda Poleza. <div class="container">
+Sobre o projeto antigo, Absorvendo Necessidades, o pix ia para Graziela Poleza, mãe de Duda Poleza. Enquanto o pix do Alimentando Necessidades, vai para Eduarda Poleza. <div class="container">
     <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS1IMwAqBdrMixkljsyMb0hPmQRKwab_b2f0zGRbMxIQj5HjDXAM5tMaW8BEWTwqxLAF4jcrK-s5uLLF9LqNyy-nKD1I4chu_teFyKYglE3pQDKd1Cd2lbz_9SzfXI4oScK0hRXVZB4N-MeD_VEiqmD0IrhkHKpMY3XIZTyuX_iHpdijvIo5zMRQkEKA/s1280/4a830631-3110-478a-82bb-c9019361000c.jpeg" width="200" height="400" />
 </div>
 
@@ -74,6 +74,8 @@ Fizemos o OSINT da primeira e a mesma não foi tirada em Blumenau mas sim, em um
 A foto da entrega da marmita foi tirada na frente do restaurante do padrasto da Duda Polaza, que vende marmitas na cidade de Pomerode - SC, chamado de Temperos do Mika
 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2et6pzIJqWfFMfBgFND6sLRAGZLKZ1c0Yu1HWPrNcXEklYq65zIMCg0kSpoj4uphfUn2qYHCITzzukJ9LNSu73JDV-Sfa54fQcnvCOmWuroHV5evUcY-3r84bwynsnNds4InWYnqxbriCgTezc8SMRvXet-9oBypLH7OzqlughWbK7oWGHAdGDDZeoQ/s1280/f76ee238-9c3d-4acb-b709-f62481acba6d.jpeg" width="250" height="500" />
 </div>
+
+Também encontram-se divergências nos dados dos tweets do projeto Alimentando Necessidades, onde, em um mês ė informado que foi encontrado X quantidade de quentinhas no meses anteriores, enquanto nos meses anteriores, encontram-se tweets com outros valores. Como isso foi recorrente e encontramos uma grande quantidade, não vamos colocar os prints das imagens, vocês podem achar com uma stalkeada mínima no twitter  [https://twitter.com/alimentando_n](https://twitter.com/alimentando_n)
 
 O estudo do caso ainda está em desenvolvimento e desde então não temos a intenção de afirmar alguma coisa mas sim de estimular o pensamento crítico e a pesquisa para esclarecimentos. 
 
