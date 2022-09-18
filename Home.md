@@ -44,7 +44,7 @@ Utilizamos o IP Logger, famosa ferramenta de captura de IP utilizando engenharia
 
 No nosso painel de controle, o IP dela bateu perto, de Gaspar, um município a 35min de Blumenau, quase vizinho. Também estava em algumas blocklist mas normal por ela está utilizando via celular (iOS), por isso, não levamos em consideração na pesquisa. 
 <div class="container">
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhH3isu-7qYGz_jnosAzhvtVc5DcA4IizhPJ7tc2Cnuqky2la6y7-sAMbvtcJxAXWg-3vMCQc7aqkiOQzHjvZpxi9lRWPoXk3ybaBC15SCSCzWwb1SMXeOpy7Xnl8BsBangcY4d_39hGfzXl363eWjExHYhIyB8qyYdfju3JBsTsovLk5NyYx8vthIM8Q/s1280/89aec12f-4659-47c1-84b8-18ff027162dc.jpeg" width="600" height="150" />
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGXzLxbcMw4EexUyoSR2Jh_oygUDbkHSYtlJldYl2OTeLEODyYAd7xYZoZ4Cno5Lpgqlfrv6jWgoHSt2EWSU5x5NmDM8u7nfvzMbvQZJXV50Lw-u2Aa2_p-Jmezlyq30GgJmZA-tTnb3FEJlClpj2Zcw6vzqQGF_7ZYk5pSHgX7q5ji87cvsXrrqn3-w/s1024/7420dee3-a75e-4099-b01a-1e46c61d8f68.jpeg" width="600" height="150" />
 </div>
 
 Mesmo assim, ela dizia que o Tainara dela era com I e não Y e ela não fazia ideia desse projeto. Porém, fomos atrás de mais informações para confirmar se ela era ou não a Taynara_Motta10 que estávamos procurando para validar a sua existência. Achamos todas as redes sociais da mesma e em nenhuma há ligação ou conexão com Duda Polaza (então melhor amiga da Taynara_Motta10) ou projeto alimentando necessidades. Achamos inclusive o Tainara Mota d* R* L onde a escrita não bate com a da Taynara_Motta10. (Não vamos divulgar com imagens para preservar a mesma)
