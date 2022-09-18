@@ -86,6 +86,6 @@ Por fim, outra inconsistência foi em um relato de que teriam sido hackeados ha 
 
 
 
-### O estudo do caso ainda está em desenvolvimento e desde então não temos a intenção de afirmar alguma coisa mas sim de estimular o pensamento crítico e a pesquisa para esclarecimentos. 
+### O estudo do caso ainda está em desenvolvimento e desde então não temos a intenção de afirmar alguma coisa mas sim de estimular o pensamento crítico e a pesquisa para esclarecimentos. A nossa intenção não é, de alguma forma, fazer justiça moral sobre algum fato mas sim, pesquisar, através de ferramentas de OSINT (Open source intelligence). Nosso comprometimento é apenas com a pesquisa. 
 
 
