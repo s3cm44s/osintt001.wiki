@@ -71,8 +71,8 @@ Fizemos o OSINT da primeira e a mesma não foi tirada em Blumenau mas sim, em um
  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-E7MhRJQ4b92Ec-8x-36U0nF0eRqmiRylzs9xAwRB_sVaBm5tGA3JLpYYAlK3VX49XyxzvceZiwELrGMmXq-0_Jpv5c2W-w6fnq6bqo8KqswhJN_Q8JrArl9kM76isQtFL5n3stu2jxZR1r0Ao_uY9N90U3jXpyr9MlvyuwNQpmGp0E5RXs2qsM__7Q/s800/d99d002e-c31e-4840-9b17-4490ee512bcd.jpeg" width="850" height="300" />
 </div>
 
-A foto foi tirada na frente do restaurante do padrasto da Duda Polaza, que vende marmitas na cidade de Pomerode - SC. 
- <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2et6pzIJqWfFMfBgFND6sLRAGZLKZ1c0Yu1HWPrNcXEklYq65zIMCg0kSpoj4uphfUn2qYHCITzzukJ9LNSu73JDV-Sfa54fQcnvCOmWuroHV5evUcY-3r84bwynsnNds4InWYnqxbriCgTezc8SMRvXet-9oBypLH7OzqlughWbK7oWGHAdGDDZeoQ/s1280/f76ee238-9c3d-4acb-b709-f62481acba6d.jpeg" width="250" height="500" />
+A foto da entrega da marmita foi tirada na frente do restaurante do padrasto da Duda Polaza, que vende marmitas na cidade de Pomerode - SC, chamado de Temperos do Mika
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2et6pzIJqWfFMfBgFND6sLRAGZLKZ1c0Yu1HWPrNcXEklYq65zIMCg0kSpoj4uphfUn2qYHCITzzukJ9LNSu73JDV-Sfa54fQcnvCOmWuroHV5evUcY-3r84bwynsnNds4InWYnqxbriCgTezc8SMRvXet-9oBypLH7OzqlughWbK7oWGHAdGDDZeoQ/s1280/f76ee238-9c3d-4acb-b709-f62481acba6d.jpeg" width="250" height="500" />
 </div>
 
 O estudo do caso ainda está em desenvolvimento e desde então não temos a intenção de afirmar alguma coisa mas sim de estimular o pensamento crítico e a pesquisa para esclarecimentos. 
